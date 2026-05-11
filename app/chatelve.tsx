@@ -32,7 +32,7 @@ export default function ChatElve() {
             justifyContent: "space-between",
           }}
         >
-          <Menu color="white" size={22} />
+          <Menu color="white" size={21} />
 
           <Text style={{ color: "white", fontSize: 18, fontWeight: "600" }}>
             Elve
